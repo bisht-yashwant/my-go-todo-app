@@ -1,0 +1,29 @@
+# Root directory of your project
+root = "."
+
+# Temporary binary output folder
+tmp_dir = "tmp"
+
+# Commands to build and run
+[build]
+  cmd = "go run main.go"
+  bin = "tmp/main"
+  include_ext = ["go", "tpl", "tmpl", "html"]
+  exclude_dir = ["docs", "tests"]
+  exclude_file = []
+  follow_symlink = true
+
+# Logging and console display
+[color]
+  main = "yellow"
+  watcher = "cyan"
+  build = "green"
+  runner = "magenta"
+  error = "red"
+
+[log]
+  time = true
+
+# Keep this on if you use Go modules
+[mod]
+  enabled = true
